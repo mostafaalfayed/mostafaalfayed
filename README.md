@@ -14,11 +14,12 @@
 | [arabic-report](https://github.com/mostafaalfayed/arabic-report) | تقرير HTML عربي كامل من ملف CSV، صفحة واحدة تعمل بدون إنترنت | `pip install git+https://github.com/mostafaalfayed/arabic-report.git` |
 | [arabic-store-api](https://github.com/mostafaalfayed/arabic-store-api) | واجهة برمجية لمتجر: منتجات وتصنيفات وطلبات ومخزون، برسائل عربية، بدون أي مكتبة | `git clone` ثم `npm start` |
 | [arabic-phone-tools](https://github.com/mostafaalfayed/arabic-phone-tools) | أرقام التليفون العربية: توحيد الصيغة، تحقق، كشف المشغل، 17 دولة | `pip install git+https://github.com/mostafaalfayed/arabic-phone-tools.git` |
+| [arabic-name-parser](https://github.com/mostafaalfayed/arabic-name-parser) | تحليل الأسماء العربية: أول وأب وعائلة، ألقاب وأسماء مركبة، ومفتاح لمنع التكرار | `pip install git+https://github.com/mostafaalfayed/arabic-name-parser.git` |
 
 ## لماذا هذه الأدوات
 
-- **بدون اعتماديات** إلا لو لازم: أربع من الست تعمل بمكتبة اللغة القياسية وحدها.
-- **الاختبارات أولًا**: 102 اختبار تلقائي بين المشروعات الستة، وكل اختبار بيشتغل بأمر واحد.
+- **بدون اعتماديات** إلا لو لازم: خمس من السبع تعمل بمكتبة اللغة القياسية وحدها.
+- **الاختبارات أولًا**: 124 اختبار تلقائي بين المشروعات السبعة، وكل اختبار بيشتغل بأمر واحد.
 - **عربي حقيقي**: أرقام عربية، اتجاه من اليمين لليسار، شهور مصرية وشامية، عملات عربية، ورسائل خطأ بالعربي.
 
 ## نحتاج حالة مشابهة في شغلك؟
