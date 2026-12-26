@@ -16,11 +16,12 @@
 | [arabic-phone-tools](https://github.com/mostafaalfayed/arabic-phone-tools) | أرقام التليفون العربية: توحيد الصيغة، تحقق، كشف المشغل، 17 دولة | `pip install git+https://github.com/mostafaalfayed/arabic-phone-tools.git` |
 | [arabic-name-parser](https://github.com/mostafaalfayed/arabic-name-parser) | تحليل الأسماء العربية: أول وأب وعائلة، ألقاب وأسماء مركبة، ومفتاح لمنع التكرار | `pip install git+https://github.com/mostafaalfayed/arabic-name-parser.git` |
 | [arabic-invoice-totals](https://github.com/mostafaalfayed/arabic-invoice-totals) | فحص إجماليات الفواتير: إعادة حساب البنود والخصم والضريبة والإجمالي ومقارنتها بالمكتوب | `pip install git+https://github.com/mostafaalfayed/arabic-invoice-totals.git` |
+| [arabic-slug](https://github.com/mostafaalfayed/arabic-slug) | روابط عربية قابلة للقراءة من العناوين، عربية أو لاتينية | `pip install git+https://github.com/mostafaalfayed/arabic-slug.git` |
 
 ## لماذا هذه الأدوات
 
-- **بدون اعتماديات** إلا لو لازم: ست من الثمانية تعمل بمكتبة اللغة القياسية وحدها.
-- **الاختبارات أولًا**: 148 اختبار تلقائي بين المشروعات الثمانية، وكل اختبار بيشتغل بأمر واحد.
+- **بدون اعتماديات** إلا لو لازم: سبع من التسعة تعمل بمكتبة اللغة القياسية وحدها.
+- **الاختبارات أولًا**: 171 اختبار تلقائي بين المشروعات التسعة، وكل اختبار بيشتغل بأمر واحد.
 - **عربي حقيقي**: أرقام عربية، اتجاه من اليمين لليسار، شهور مصرية وشامية، عملات عربية، ورسائل خطأ بالعربي.
 
 ## نحتاج حالة مشابهة في شغلك؟
