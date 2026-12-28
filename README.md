@@ -18,11 +18,12 @@
 | [arabic-invoice-totals](https://github.com/mostafaalfayed/arabic-invoice-totals) | فحص إجماليات الفواتير: إعادة حساب البنود والخصم والضريبة والإجمالي ومقارنتها بالمكتوب | `pip install git+https://github.com/mostafaalfayed/arabic-invoice-totals.git` |
 | [arabic-slug](https://github.com/mostafaalfayed/arabic-slug) | روابط عربية قابلة للقراءة من العناوين، عربية أو لاتينية | `pip install git+https://github.com/mostafaalfayed/arabic-slug.git` |
 | [arabic-catalog-cleaner](https://github.com/mostafaalfayed/arabic-catalog-cleaner) | تنظيف كتالوج منتجات عربي: أسعار وتوفر وتكرار، مع CSV للاستيراد ونص واتساب | `pip install git+https://github.com/mostafaalfayed/arabic-catalog-cleaner.git` |
+| [arabic-search](https://github.com/mostafaalfayed/arabic-search) | بحث عربي: توحيد نصوص وتقطيع وفهرس بترتيب بالصلة يتحمل الأخطاء الكتابية | `pip install git+https://github.com/mostafaalfayed/arabic-search.git` |
 
 ## لماذا هذه الأدوات
 
-- **بدون اعتماديات** إلا لو لازم: ثماني من العشرة تعمل بمكتبة اللغة القياسية وحدها.
-- **الاختبارات أولًا**: 190 اختبار تلقائي بين المشروعات العشرة، وكل اختبار بيشتغل بأمر واحد.
+- **بدون اعتماديات** إلا لو لازم: تسع من الأحد عشر تعمل بمكتبة اللغة القياسية وحدها.
+- **الاختبارات أولًا**: 218 اختبار تلقائي بين المشروعات الأحد عشر، وكل اختبار بيشتغل بأمر واحد.
 - **عربي حقيقي**: أرقام عربية، اتجاه من اليمين لليسار، شهور مصرية وشامية، عملات عربية، ورسائل خطأ بالعربي.
 
 ## نحتاج حالة مشابهة في شغلك؟
