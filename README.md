@@ -20,11 +20,12 @@
 | [arabic-catalog-cleaner](https://github.com/mostafaalfayed/arabic-catalog-cleaner) | تنظيف كتالوج منتجات عربي: أسعار وتوفر وتكرار، مع CSV للاستيراد ونص واتساب | `pip install git+https://github.com/mostafaalfayed/arabic-catalog-cleaner.git` |
 | [arabic-search](https://github.com/mostafaalfayed/arabic-search) | بحث عربي: توحيد نصوص وتقطيع وفهرس بترتيب بالصلة يتحمل الأخطاء الكتابية | `pip install git+https://github.com/mostafaalfayed/arabic-search.git` |
 | [arabic-hijri-ics](https://github.com/mostafaalfayed/arabic-hijri-ics) | تقويم هجري: يولّد ملف .ics بالمناسبات الهجرية يفتح في جوجل كالندر وآوتلوك، مع إزاحة يوم لرؤية الهلال | `pip install git+https://github.com/mostafaalfayed/arabic-hijri-ics.git` |
+| [arabic-ocr-receipt](https://github.com/mostafaalfayed/arabic-ocr-receipt) | قراءة فاتورة من نص OCR عربي: تنظيف الحروف المفصولة والأرقام، واستخراج المتجر والتاريخ والإجمالي والبنود كـ JSON | `pip install git+https://github.com/mostafaalfayed/arabic-ocr-receipt.git` |
 
 ## لماذا هذه الأدوات
 
-- **بدون اعتماديات** إلا لو لازم: عشر من الاثني عشر تعمل بمكتبة اللغة القياسية وحدها.
-- **الاختبارات أولًا**: 240 اختبار تلقائي بين المشروعات الاثني عشر، وكل اختبار بيشتغل بأمر واحد.
+- **بدون اعتماديات** إلا لو لازم: أحد عشر من الثلاثة عشر تعمل بمكتبة اللغة القياسية وحدها.
+- **الاختبارات أولًا**: 289 اختبار تلقائي بين المشروعات الثلاثة عشر، وكل اختبار بيشتغل بأمر واحد.
 - **عربي حقيقي**: أرقام عربية، اتجاه من اليمين لليسار، شهور مصرية وشامية، عملات عربية، ورسائل خطأ بالعربي.
 
 ## نحتاج حالة مشابهة في شغلك؟
