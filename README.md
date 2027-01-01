@@ -22,11 +22,12 @@
 | [arabic-hijri-ics](https://github.com/mostafaalfayed/arabic-hijri-ics) | تقويم هجري: يولّد ملف .ics بالمناسبات الهجرية يفتح في جوجل كالندر وآوتلوك، مع إزاحة يوم لرؤية الهلال | `pip install git+https://github.com/mostafaalfayed/arabic-hijri-ics.git` |
 | [arabic-ocr-receipt](https://github.com/mostafaalfayed/arabic-ocr-receipt) | قراءة فاتورة من نص OCR عربي: تنظيف الحروف المفصولة والأرقام، واستخراج المتجر والتاريخ والإجمالي والبنود كـ JSON | `pip install git+https://github.com/mostafaalfayed/arabic-ocr-receipt.git` |
 | [arabic-address-parser](https://github.com/mostafaalfayed/arabic-address-parser) | تفكيك العنوان العربي الحر لحقول: شارع ومبنى ودور وشقة وحي ومدينة ومحافظة، مع مفتاح موحّد لمنع التكرار | `pip install git+https://github.com/mostafaalfayed/arabic-address-parser.git` |
+| [arabic-bank-statement](https://github.com/mostafaalfayed/arabic-bank-statement) | توحيد كشوف الحساب البنكية العربية في جدول واحد: تاريخ وبيان ومدين ودائن ورصيد، مع فحص الرصيد لكشف الصفوف الناقصة | `pip install git+https://github.com/mostafaalfayed/arabic-bank-statement.git` |
 
 ## لماذا هذه الأدوات
 
-- **بدون اعتماديات** إلا لو لازم: اثنا عشر من الأربعة عشر تعمل بمكتبة اللغة القياسية وحدها.
-- **الاختبارات أولًا**: 327 اختبار تلقائي بين المشروعات الأربعة عشر، وكل اختبار بيشتغل بأمر واحد.
+- **بدون اعتماديات** إلا لو لازم: ثلاثة عشر من الخمسة عشر تعمل بمكتبة اللغة القياسية وحدها.
+- **الاختبارات أولًا**: 367 اختبار تلقائي بين المشروعات الخمسة عشر، وكل اختبار بيشتغل بأمر واحد.
 - **عربي حقيقي**: أرقام عربية، اتجاه من اليمين لليسار، شهور مصرية وشامية، عملات عربية، ورسائل خطأ بالعربي.
 
 ## نحتاج حالة مشابهة في شغلك؟
